@@ -1,0 +1,3 @@
+{
+    "serverConfig": "{\"mcpServers\":{\"excel-mcp-server\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/excel-mcp-server\"],\"values\":{}}}}"
+}

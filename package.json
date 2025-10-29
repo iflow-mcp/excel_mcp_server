@@ -1,8 +1,11 @@
 {
-  "name": "excel-mcp-server",
+  "name": "@iflow-mcp/excel-mcp-server",
   "version": "1.0.0",
   "description": "Model Context Protocol server for Excel automation",
   "main": "dist/index.js",
+  "bin": {
+    "excel-mcp-server": "dist/index.js"
+  },
   "type": "module",
   "scripts": {
     "build": "tsc",
